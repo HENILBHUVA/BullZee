@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.nav-link{
+  margin-left: 40px;
+}
+.nav-link:hover {
+  color:rgb(56, 126, 209)!important;
+}
+#supportHero{
+  background: rgb(56, 126, 209);
+  color: white;
+}
+#supportHero a{
+  color: white;
+  line-height: 2.4;
+  margin-right: 30px;
+  font-size: 17px;
+}
+#supportHero a {
+  position: relative; 
+  text-decoration: none; 
+}
+
+#supportHero a::after {
+  content: ""; 
+  display: block; 
+  height: 2px; 
+  background: white; 
+  position: absolute; 
+  left: 0; 
+  bottom: -4px;
+  width: 100%; 
+}
+
+
+#supportWrapper{
+  display: flex;
+  justify-content: space-between;
+  margin: 0 30px;
+}
+
+#supportHero input{
+  padding:18px 50px ;
+  width: 100% ;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+}
+
+.btn{
+  background-color: rgb(56, 126, 209);
+}
+.btn:hover{
+  background: rgb(39, 32, 32);
+  border: none;
+}
+.container{
+  color: #424242;
+}
+
+.social{
+  display: flex;
+  justify-content: flex-start;
+  list-style: none;
+  padding: 2px;
+}
+.social li{
+  margin: 8px;
+}
+.social a{
+  color: #424242;
+  font-size: xx-large;
+}
